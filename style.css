@@ -10,9 +10,9 @@ body {
     color: #005596;
 }
 
-/* Header / Navbar Styling */
+/* --- Header / Navbar Styling --- */
 .navbar {
-    background-color: #0072bc; /* Standard Bajaj Blue */
+    background-color: #0072bc; /* The main blue bar */
     height: 60px;
     padding: 0 25px;
     display: flex;
@@ -23,6 +23,8 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+    /* Ensure no background or padding is creating a white box here */
+    background-color: transparent; 
 }
 
 .header-logo {
@@ -30,10 +32,12 @@ body {
     width: auto;
     display: block;
     object-fit: contain;
+    /* Ensure no background is on the image element itself */
+    background: transparent; 
 }
 
 .header-text {
-    /* Updated to dark blue matching the logo */
+    /* Set to dark blue to match the logo text as requested */
     color: #003366; 
     font-size: 16px;
     font-weight: 700;
@@ -42,7 +46,7 @@ body {
     font-family: sans-serif;
 }
 
-/* Main Layout */
+/* --- Main Layout --- */
 .content-wrapper {
     max-width: 1200px;
     margin: 60px auto;
@@ -56,7 +60,7 @@ body {
     color: #0072bc;
 }
 
-/* Data Grid Styling */
+/* --- Data Grid Styling --- */
 .data-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -85,7 +89,7 @@ body {
     color: #3498db;
 }
 
-/* Footer Section Styling */
+/* --- Footer Section Styling --- */
 .footer-cta {
     margin-top: 150px;
 }
@@ -122,7 +126,7 @@ body {
 .btn-filled { background-color: #f39c12; color: white; }
 .btn-outlined { background-color: transparent; color: #f39c12; }
 
-/* Contact Icons */
+/* --- Contact Icons --- */
 .icon-row {
     display: flex;
     justify-content: center;
